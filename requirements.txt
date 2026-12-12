@@ -1,0 +1,2 @@
+# Laptop simulation uses only the Python standard library.
+# On Raspberry Pi Pico, install MicroPython firmware and use its built-in machine/dht modules.
